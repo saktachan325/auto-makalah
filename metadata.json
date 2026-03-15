@@ -1,0 +1,5 @@
+{
+  "name": "AutoMakalah Generator",
+  "description": "Generator makalah akademis otomatis dengan standar 10 halaman, referensi nyata, dan format A4 siap cetak.",
+  "requestFramePermissions": []
+}
